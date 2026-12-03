@@ -1,0 +1,16 @@
+<div id="main-header" class="main-header">
+  {% if site.search_enabled != false %}
+    {% include components/search_header.html %}
+  {% else %}
+    <div></div>
+  {% endif %}
+  {% include header_custom.html %}
+  {% if site.aux_links %}
+    {% include components/aux_nav.html %}
+  {% endif %}
+</div>
+<div class="deprecation-banner" role="note">
+  This version of the intro course is no longer maintained.
+  The current course lives on the
+  <a href="https://uw-i2.org/intro-course/">main i2 website</a>.
+</div>
